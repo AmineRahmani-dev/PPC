@@ -1,0 +1,39 @@
+/* style.css */
+
+/* Style général pour AnchorPane */
+.anchor-pane {
+    -fx-background-color: #f0f8ff; /* bleu clair */
+    -fx-padding: 10;
+}
+
+/* Labels */
+.label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333333;
+}
+
+/* ChoiceBox et Slider */
+.choice-box, .slider {
+    -fx-pref-height: 25;
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: #4CAF50; /* vert */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* ListViews */
+.list-view {
+    -fx-border-color: #888888;
+    -fx-border-width: 1;
+}
+
+/* TextArea */
+.text-area {
+    -fx-border-color: #888888;
+    -fx-border-width: 1;
+    -fx-font-family: "Consolas";
+}
